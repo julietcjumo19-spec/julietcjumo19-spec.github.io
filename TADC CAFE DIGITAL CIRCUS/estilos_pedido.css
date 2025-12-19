@@ -1,0 +1,198 @@
+/* ==============================
+   RESET
+============================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ==============================
+   BODY
+============================== */
+body {
+    background-color: #1e1e1e;
+    color: #fff;
+    line-height: 1.6;
+}
+
+/* ==============================
+   HEADER
+============================== */
+.barra-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 50px;
+    background-color: #111;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.barra-superior .logo img {
+    width: 120px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.barra-superior .logo img:hover {
+    transform: scale(1.1);
+}
+
+.iconos ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.iconos ul li {
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.iconos ul li:hover {
+    color: #00c06b;
+    transform: translateY(-3px);
+}
+
+.buscador input {
+    padding: 10px 20px;
+    border-radius: 50px;
+    border: 1px solid #333;
+    outline: none;
+    background-color: #222;
+    color: #fff;
+    transition: all 0.3s ease;
+    width: 180px;
+}
+
+.buscador input:focus {
+    border-color: #00c06b;
+    width: 230px;
+}
+
+/* ==============================
+   CONTENEDOR PRINCIPAL
+============================== */
+.contenedor-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    gap: 50px;
+    text-align: center;
+}
+
+/* ==============================
+   MENSAJE DE PAGO EXITOSO
+============================== */
+.ok {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.circulo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: #700315;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    color: #fff;
+    box-shadow: 0 8px 25px rgba(63, 2, 50, 0.4);
+    transition: transform 0.3s;
+}
+
+.circulo:hover {
+    transform: scale(1.15);
+}
+
+.ok h1 {
+    font-size: 2.8rem;
+    font-weight: 800;
+}
+
+.ok p {
+    font-size: 1.2rem;
+    color: #ccc;
+    max-width: 600px;
+}
+
+.btn-seguimiento {
+    background-color: #002dc0;
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn-seguimiento:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 45, 192, 0.5);
+}
+
+/* ==============================
+   IMAGEN DEL REPARTIDOR
+============================== */
+.imagen-repartidor img {
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+    transition: transform 0.3s;
+}
+
+.imagen-repartidor img:hover {
+    transform: scale(1.05);
+}
+
+/* ==============================
+   FOOTER
+============================== */
+.pie {
+    background-color: #111;
+    color: #888;
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+@media (max-width: 768px) {
+    .barra-superior {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .buscador input {
+        width: 100%;
+    }
+
+    .circulo {
+        width: 120px;
+        height: 120px;
+        font-size: 3rem;
+    }
+
+    .btn-seguimiento {
+        width: 90%;
+        text-align: center;
+        padding: 12px 20px;
+    }
+
+    .imagen-repartidor img {
+        width: 80%;
+    }
+}

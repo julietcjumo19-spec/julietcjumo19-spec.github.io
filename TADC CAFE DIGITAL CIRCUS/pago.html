@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compra de Producto - TADC Café</title>
+    <link rel="stylesheet" href="pago.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <img src="logo blanco - copia.png" alt="Logo TADC Café">
+        </div>
+
+        <<nav class="menu-nav">
+    <ul>
+        <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+        <li><a href="#"><i class="fas fa-utensils"></i> Platillos</a></li>
+        <li><a href="#"><i class="fas fa-ice-cream"></i> Postres</a></li>
+        <li><a href="#"><i class="fas fa-newspaper"></i> Artículos</a></li>
+    </ul>
+</nav>
+
+
+        <div class="buscador">
+            <input type="text" placeholder="Buscar...">
+            <button><i class="fas fa-magnifying-glass"></i></button>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="checkout">
+        <!-- PRODUCTO -->
+        <div class="left">
+            <div class="product">
+                <div class="product-image">
+                    <img src="producto 8.jpg" alt="Merch Peluches Ponny y Jax">
+                </div>
+                <div class="product-info">
+                    <h1 class="product-title">Merch Peluches Ponny y Jax</h1>
+                    <p class="product-description">
+                        Combo profesional de peluches de 25cm: Jax y Ponny, perfectos para coleccionar o regalar.
+                    </p>
+                    <p class="product-price">$25.00</p>
+                </div>
+            </div>
+
+            <div class="delivery">
+                <h3>Datos de entrega</h3>
+                <form class="delivery-form">
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name" name="name" placeholder="Tu nombre completo">
+
+                    <label for="address">Dirección:</label>
+                    <input type="text" id="address" name="address" placeholder="Tu dirección">
+
+                    <label for="notes">Notas adicionales:</label>
+                    <textarea id="notes" name="notes" placeholder="Indica algo especial si quieres..."></textarea>
+                </form>
+            </div>
+        </div>
+
+        <!-- MÉTODOS DE PAGO -->
+        <div class="right">
+            <h3>Métodos de pago</h3>
+            <div class="payments">
+                <button class="pay plin">Plin</button>
+                <button class="pay bcp">BCP</button>
+                <button class="pay yape">Yape</button>
+            </div>
+            <button class="pay-btn">Confirmar Compra</button>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2025 TADC Café. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- SCRIPT PARA HACER LA VINCULACIÓN -->
+    <script>
+        document.querySelector(".plin").addEventListener("click", function() {
+            window.location.href = "pedido_exitoso.html";
+        });
+
+        document.querySelector(".bcp").addEventListener("click", function() {
+            window.location.href = "pedido_exitoso.html";
+        });
+
+        document.querySelector(".yape").addEventListener("click", function() {
+            window.location.href = "pedido_exitoso.html";
+        });
+    </script>
+
+</body>
+</html>
